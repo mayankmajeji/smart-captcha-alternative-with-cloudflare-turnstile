@@ -181,3 +181,14 @@ This plugin connects to Cloudflare Turnstile service to provide CAPTCHA verifica
 
 = 1.0.0 =
 Initial release.
+
+== Credits ==
+
+Built and maintained by <a href="https://mayankmajeji.com/" rel="friend" title="Mayank Majeji">Mayank Majeji</a>, co-founder of <a href="https://pluginauditor.com/" rel="friend">Plugin Auditor</a> and <a href="https://unmaskwp.com/" rel="friend">UnmaskWP</a>.
+
+= More free plugins by the author =
+
+* <a href="https://wordpress.org/plugins/ultimate-auditor/">Ultimate Auditor</a>: check the plugins on your site for security and quality issues, from your WordPress admin.
+* <a href="https://wordpress.org/plugins/menupilot/">MenuPilot</a>: import and export menus, with a preview first.
+
+If this plugin helps you, a rating on WordPress.org helps others find it.
