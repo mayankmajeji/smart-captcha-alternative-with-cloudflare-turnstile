@@ -50,11 +50,11 @@ The plugin is lightweight, loads only when required, and performs server-side ve
 * bbPress Create Topic & Reply Forms
 
 **Why Choose This Plugin:**
-* Zero user friction — no puzzles or image challenges
-* Privacy-focused — respects user privacy while providing security
-* Performance optimized — scripts load only when forms are present
-* Currently free — no premium version, no hidden costs, no tracking
-* Server-side validation — secure verification through Cloudflare's API
+* Zero user friction: no puzzles or image challenges
+* Privacy-focused: respects user privacy while providing security
+* Performance optimized: scripts load only when forms are present
+* Currently free: no premium version, no hidden costs, no tracking
+* Server-side validation: secure verification through Cloudflare's API
 
 == Features ==
 
@@ -84,7 +84,7 @@ Setting up Cloudflare Turnstile protection is straightforward:
 1. Create your Turnstile keys in the Cloudflare dashboard (Site Key and Secret Key)
 2. Navigate to Dashboard → Smart Cloudflare Turnstile in your WordPress admin
 3. Enter your keys and choose which forms to protect
-4. Save your settings — Turnstile will now appear on your selected forms
+4. Save your settings. Turnstile will now appear on your selected forms
 
 That's it! Your forms are now protected from spam and bots.
 
