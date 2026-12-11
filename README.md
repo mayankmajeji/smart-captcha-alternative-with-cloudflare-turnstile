@@ -1,6 +1,6 @@
 # SmartCT
 
-Lightweight, privacy‑first integration of Cloudflare Turnstile with WordPress core forms and WooCommerce. No puzzles, no images — just a fast, accessible user experience.
+Lightweight, privacy‑first integration of Cloudflare Turnstile with WordPress core forms and WooCommerce. No puzzles, no images, just a fast, accessible user experience.
 
 ## Features
 
